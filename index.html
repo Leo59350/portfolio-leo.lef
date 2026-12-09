@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Léo Lefebvre">
+    <meta name="theme-color" content="#080B10">
+
+    <title>Léo Lefebvre | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#accueil" class="logo">LEO<span>.L</span></a>
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            En apprentissage
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ACCUEIL -->
+        <section class="hero" id="accueil">
+            <div class="hero-content">
+                <p class="welcome">
+                    <span class="green">&gt;</span>
+                    BIENVENUE SUR MON PORTFOLIO
+                </p>
+
+                <h1>
+                    Bonjour, moi c'est<br>
+                    <span class="highlight">Léo Lefebvre</span>
+                </h1>
+
+                <h2>Étudiant en informatique</h2>
+
+                <p class="description">
+                    Passionné par l'informatique, je développe progressivement
+                    mes compétences en administration Linux, réseaux, programmation
+                    et cybersécurité à travers mes cours et mes projets.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projets" class="btn-primary">
+                        Découvrir mes projets ↗
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        Me contacter
+                    </a>
+                </div>
+
+                <p class="location">
+                    <span class="status-dot"></span>
+                    Curieux, motivé et en apprentissage continu
+                </p>
+            </div>
+
+            <!-- TERMINAL -->
+            <div class="terminal">
+                <div class="terminal-header">
+                    <div class="terminal-dots">
+                        <button
+                            class="terminal-action red"
+                            id="restart-terminal"
+                            type="button"
+                            aria-label="Relancer le terminal"
+                            title="Relancer le terminal"
+                        ></button>
+
+                        <span class="yellow"></span>
+
+                        <a
+                            class="terminal-action"
+                            id="play-rickroll"
+                            href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Ouvrir la vidéo Rick Astley sur YouTube"
+                            title="Ouvrir YouTube"
+                        ><span class="green-dot"></span></a>
+                    </div>
+
+                    <p>leo@portfolio: ~</p>
+                </div>
+
+                <div class="terminal-body">
+                    <div class="terminal-lines" id="terminal-lines">
+                        <p class="command">
+                            <span class="prompt">leo@portfolio:~$</span>
+                            whoami
+                        </p>
+                        <p class="output">Léo Lefebvre</p>
+
+                        <p class="command">
+                            <span class="prompt">leo@portfolio:~$</span>
+                            cat domaines.txt
+                        </p>
+                        <p class="output">Linux · Réseaux · Développement</p>
+
+                        <p class="command">
+                            <span class="prompt">leo@portfolio:~$</span>
+                            cat technologies.txt
+                        </p>
+                        <p class="output">Golang · HTML · CSS</p>
+
+                        <p class="command">
+                            <span class="prompt">leo@portfolio:~$</span>
+                            <span class="cursor"></span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- À PROPOS -->
+        <section class="section about" id="apropos">
+            <p class="section-label">// 01 — À PROPOS</p>
+
+            <h2>Qui suis-je<span class="green"> ?</span></h2>
+
+            <div class="about-card">
+                <div class="about-symbol">&lt;/&gt;</div>
+
+                <div>
+                    <h3>Apprendre, expérimenter, progresser.</h3>
+
+                    <p>
+                        Je suis étudiant en Bachelor Cybersécurité à Ynov Campus Lille.
+                        Sérieux, curieux et ambitieux, je m'intéresse particulièrement
+                        à l'informatique et à la cybersécurité. J'aime découvrir de
+                        nouvelles technologies, développer mes connaissances et relever
+                        de nouveaux défis. Mes différentes expériences professionnelles
+                        m'ont également permis de renforcer mon sens de l'organisation,
+                        mon autonomie et ma capacité à travailler en équipe. À travers
+                        ce portfolio, je souhaite présenter mon parcours, mes compétences
+                        et les projets qui contribuent à mon évolution dans le domaine
+                        informatique et personnel.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETS -->
+        <section class="section projects" id="projets">
+            <p class="section-label">// 02 — MES RÉALISATIONS</p>
+
+            <h2>Mes <span class="green">projets</span></h2>
+
+            <p class="section-intro">
+                Voici différents domaines que j'explore et développe
+                au fil de mon parcours.
+            </p>
+
+            <div class="projects-grid">
+
+                <!-- PROJECT 001 -->
+                <a
+                    href="https://github.com/Leo59350/Projet-Red"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-card"
+                >
+                    <div class="project-card-top">
+                        <span class="project-number">PROJECT_001</span>
+                        <span class="project-github">↗</span>
+                    </div>
+
+                    <h3>Projet Red - Ymmersion en B1</h3>
+
+                    <p>
+                        Petit jeu RPG fantaisie en groupe que j'ai réaliser pendant
+                        mes premiers mois à Ynov
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Golang</span>
+                    </div>
+
+                    <div class="project-card-bottom">
+                        Voir le dépôt GitHub →
+                    </div>
+                </a>
+
+                <!-- PROJECT 002 -->
+                <a
+                    href="https://github.com/Leo59350/NOCLIP---Aventure--Ynov-"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-card"
+                >
+                    <div class="project-card-top">
+                        <span class="project-number">PROJECT_002</span>
+                        <span class="project-github">↗</span>
+                    </div>
+
+                    <h3>Petite aventure - B1</h3>
+
+                    <p>
+                        Aventure pièce par pièce sur le thème des backrooms avec
+                        plusieurs fins différentes
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+
+                    <div class="project-card-bottom">
+                        Voir le dépôt GitHub →
+                    </div>
+                </a>
+
+                <!-- PROJECT 003 -->
+                <a
+                    href="https://github.com/Leo59350/go-reloaded"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-card"
+                >
+                    <div class="project-card-top">
+                        <span class="project-number">PROJECT_003</span>
+                        <span class="project-github">↗</span>
+                    </div>
+
+                    <h3>Go-Reloaded - B1</h3>
+
+                    <p>
+                        Programme Go utilisant uniquement la bibliothèque standard.
+                        Il lit un fichier, transforme son texte et écrit le résultat
+                        dans un autre fichier.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Golang</span>
+                    </div>
+
+                    <div class="project-card-bottom">
+                        Voir le dépôt GitHub →
+                    </div>
+                </a>
+
+                <!-- PROJECT 004 -->
+                <a
+                    href="https://github.com/Leo59350/Traducteur-Morse"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-card"
+                >
+                    <div class="project-card-top">
+                        <span class="project-number">PROJECT_004</span>
+                        <span class="project-github">↗</span>
+                    </div>
+
+                    <h3>Traducteur en Morse - B1</h3>
+
+                    <p>
+                        Ce programme traduit du texte en Morse et du Morse en texte.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Golang</span>
+                    </div>
+
+                    <div class="project-card-bottom">
+                        Voir le dépôt GitHub →
+                    </div>
+                </a>
+
+                <!-- PROJECT 005 -->
+                <article class="project-link-card">
+                    <div class="project-card-top">
+                        <span class="project-number">PROJECT_005</span>
+                        <span class="project-github" aria-hidden="true">🏆</span>
+                    </div>
+
+                    <h3>CTF Ynov — Lille - B1</h3>
+
+                    <p>
+                        J'ai participé à mon premier CTF d'Ynov et terminé 13e à Lille,
+                        ainsi que 42e sur 222 équipes au classement général.
+                    </p>
+
+                    <p>
+                        <strong>Le CTF (Capture The Flag) est un format pédagogique reconnu dans le secteur de la cybersécurité. Il permet aux étudiants de mettre en pratique leurs connaissances dans un environnement concret, stimulant et sécurisé.</strong>
+                    </p>
+
+                    <p>
+                        <strong>Les challenges proposés couvrent de nombreux domaines essentiels de la cybersécurité : Web, System, Programmation, Reverse, OSINT, Crypto, Pwn, AI, Misc.</strong>
+                    </p>
+
+                    <p>
+                        <strong>Ces thématiques couvrent un large spectre des compétences cyber actuelles et mobilisent à la fois maîtrise technique, capacité d'analyse, logique et esprit d'équipe.</strong>
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Cybersécurité</span>
+                        <span>CTF</span>
+                        <span>Travail d'équipe</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
+            <div class="contact-layout">
+                <div class="contact-aside">
+                    <p class="section-label">✉ &nbsp; CONTACT</p>
+                    <h2>Contactez<span class="green">-moi</span></h2>
+                    <p class="contact-lead">Tu as un projet, une question ou une opportunité ? N'hésite pas à m'écrire.</p>
+
+                    <a href="mailto:leo.lefebvre@ynov.com" class="contact-card">
+                        <span class="contact-icon">✉</span>
+                        <span class="contact-info"><strong>E-mail</strong><span>leo.lefebvre@ynov.com</span></span>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                    <a href="tel:+33781884581" class="contact-card">
+                        <span class="contact-icon">☎</span>
+                        <span class="contact-info"><strong>Téléphone</strong><span>07 81 88 45 81</span></span>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                    <div class="contact-card contact-static">
+                        <span class="contact-icon">⌖</span>
+                        <span class="contact-info"><strong>Localisation</strong><span>Lille, France</span></span>
+                    </div>
+
+                    <div class="contact-card contact-static">
+                        <span class="contact-icon">✦</span>
+                        <span class="contact-info"><strong>Formation</strong><span>Bachelor Cybersécurité — Ynov</span></span>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://www.linkedin.com/in/l%C3%A9o-lefebvre-878301440/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+                        <a href="https://github.com/Leo59350" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <label>Prénom <span>*</span><input name="firstName" autocomplete="given-name" required></label>
+                        <label>Nom <span>*</span><input name="lastName" autocomplete="family-name" required></label>
+                    </div>
+                    <label>E-mail <span>*</span><input type="email" name="email" autocomplete="email" required></label>
+                    <label>Sujet
+                        <select name="subject">
+                            <option>Demande de projet</option>
+                            <option>Question</option>
+                            <option>Opportunité professionnelle</option>
+                            <option>Autre</option>
+                        </select>
+                    </label>
+                    <label>Message <span>*</span><textarea name="message" rows="5" required></textarea></label>
+                    <label class="consent"><input type="checkbox" name="consent" required><span>J'accepte que mes informations soient utilisées uniquement pour répondre à mon message.</span></label>
+                    <button class="contact-submit" type="submit">➤ &nbsp; Préparer le message</button>
+                    <p class="form-note" id="form-note" aria-live="polite">Ton logiciel de messagerie s'ouvrira pour envoyer le message.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer">
+        <a href="#accueil" class="logo">LEO<span>.L</span></a>
+
+        <p>© 2026 Léo Lefebvre — Portfolio personnel</p>
+
+        <a href="#accueil" class="footer-link">
+            Retour en haut ↑
+        </a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
